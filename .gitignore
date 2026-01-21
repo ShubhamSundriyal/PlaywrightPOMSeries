@@ -1,0 +1,23 @@
+nano .gitignore
+# Maven
+target/
+*.log
+
+# Playwright
+playwright-report/
+test-results/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+
+# Node (if any)
+node_modules/
+
